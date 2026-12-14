@@ -1,0 +1,191 @@
+Ref	Name	Square
+2	V-Aid Training Institute	B-2
+3	Director Animal Husbandry's Office	C-3
+4	Poultry Farm	C-3
+5	Telegraph Training Centre	E-3
+7	Govt. Ceramic Institute	E-4
+9	Central Jute Research Institute	C-4
+10	Shāista Khān Road	B-4
+12	Film Development Corporations Office	E-4
+13	E.P.I.D.C Rest House	E-5
+14	Central Road	D-6
+16	East Pākistān Adult Education Office	D-6
+17	Naval Recruiting Centre	G-6
+18	Central Public Service Commission's Office	G-6
+19	Radio Pākistān Dacca Office	E-6
+21	Regional Laboratories of Pākistān	D-6
+22	Regional Employment Exchange	F-6
+23	Office of the Director General Industries Trade and Commerce	F-6
+24	P & T Colony	G-6
+26	Geological Survey of Pākistān Office	G-7
+27	Fishery Offices	F-7
+28	Institute of Engineers	F-7
+29	State Bank Colony	H-7
+30	Public Health Office	F-7
+31	Family Planning Association's Office	F-7
+32	Deputy High Commissioner for India in Pākistān's Office	F-7
+33	Dilkhusha Road	F-7
+34	U.S.I.S.	F-7
+35	Forest Office	F-7
+36	Rationing Office	F-7
+37	Educational Directorate	F-7
+38	Press Club	F-7
+39	Dacca Electric Supply Office	F-7
+40	Iqbāl Hall	D-7
+41	British Council	D-7
+42	U. K. High Commission	G-7
+43	Al-Baitul Mukarram	G-7
+44	Post Master General's Office	G-7
+45	Adamjee Court	G-7
+46	Chamber of Commerce Nārāyānganj	G-7
+47	Jagannāth Hall	E-7
+48	Bengali Academy	E-7
+49	President House	F-6
+50	Assembly Hall	E-7
+51	Engineering College	E-7
+52	Legislative Assembly Hall	E-7
+53	Ināyatganj Road	C-7
+54	Ganaktolly Road	C-7
+55	Nilambar Sāha Road	B-8
+56	Medical College Hospital	E-8
+57	Dacca Medical College	E-8
+58	E.P.I.D.C House	G-8
+59	Dienfa Motor Works	G-8
+60	Indian Airlines Office	G-8
+61	Morning News Office	G-8
+62	Habib Bank Ltd.	G-8
+63	National Bank of Pākistān	G-8
+64	Muslim Commercial Bank Ltd.	G-8
+66	P. E. Railway Office	F-8
+67	P. E. Railway Hospital	F-8
+68	Fazlul Haq Hall	F-8
+69	P. A. F. Recruiting Centre	F-8
+70	Dacca Museum	F-8
+71	Hussaini Dālān Road	E-8
+72	Joynāg Road	E-8
+73	Lalit Mohan Dās Lane	C-8
+74	Maternity Hospital	D-8
+75	Central Telegraph Office & Telephone Exchange	G-8
+76	Station Road	G-8
+77	Veterinary Hospital	F-8
+78	Āgha Masīh Lane	F-8
+79	National Bank Colony	H-8
+80	Dhākeshwari Colony	D-8
+81	Shaikh Sāhib's Bāzār Lane	D-8
+82	Subal Dās Road	C-8
+83	Daily Āzād Office	D-8
+84	Kāyet Toli Road	F-8
+85	Siddique Bāzār Lane	F-8
+86	Siddique Bāzār Road	F-8
+87	Bamācharan Chakravarty Road	G-8
+88	Thatāri Bāzār Road	G-8
+89	Nawābpur Road	G-8
+90	Rāmkrishna Mission School	H-8
+91	National Development Orgn.	H-8
+92	Qamrunnisa Girls' High School	H-8
+93	Hāthkhola Road	H-8
+94	Umesh Datta Road	E-8
+95	B.K. Gānguli Lane	E-8
+95	Keshab Banerjee Road	H-11
+96	Jagannāth Sāha Road	C-8
+97	Prasanna Match Factory	E-8
+98	Sir Nāzimuddīn Road	E-8
+99	Ganga Rām Sāha Lane	G-8
+100	Tāhirbāgh Lane	G-8
+101	Abhoy Dās Lane	H-9
+102	Jogīnagar Lane	G-9
+103	Kamaldaha Road	E-9
+104	Foulder Street	H-9
+105	Hare Street	G-9
+106	Begum Bāzār Road	E-9
+107	Haranāth Ghosh Road	E-9
+108	Kāzi Riāzuddīn Road	D-9
+109	Hyder Bakhsh Lane	E-9
+110	Āzam Lane	E-9
+111	Nabalak Miah Lane	E-9
+112	Bangshāl Road	F-9
+113	Nishāt Cinema	G-9
+114	Nagendra Basāk Lane	G-9
+115	Gopi Mohan Basāk Lane	G-9
+116	Larmeni Street	G-9
+117	Baldar Chowdhury Garden	H-9
+118	Balda Museum	G-9
+119	Baldar Chowdhury Garden Road	H-9
+120	Salīmullāh College	G-9
+121	Wyer Street	G-9
+122	Kāzimuddīn Siddīque Lane	F-9
+123	Training College Road	E-9
+124	Chāndnighāt Lane	E-9
+125	Moulvi Bāzār Road	E-9
+126	Chauk Circular Road	E-9
+127	Becha Rām Dewry Road	E-9
+128	Barada Kinkar Roy Lane	E-9
+129	K.P. Bose Lane	F-9
+130	Ānanda Roy Road	F-9
+131	Shakti Aushadhalaya	H-9
+132	Nawāb Yūsuf Road	F-9
+133	Yousuf Road	F-9
+134	Bāsābāri Lane	F-9
+135	Lālchānd Makhan Lane	G-9
+136	Lāl Mohan Sāha Street	G-9
+137	Bhajahari Sāha Street	G-9
+138	Shāh Sāhib Lane	H-9
+139	North Musandy Road	G-9
+140	Padmānidi Lane	G-9
+141	Goālnagar Lane	G-9
+142	Dacca Police Club	G-9
+143	Tānti Bāzār Road	F-9
+144	Syed Hasan Ali Lane	F-9
+145	K.P. Bose Street	F-9
+146	Rājendra Banerjee Street	F-9
+147	Gopi Nāth Datta Road	F-9
+148	Mitford Road	F-9
+149	Zinda Bāhār Lane	F-9
+150	Ashoke Lane	F-9
+151	Nāsīruddīn Sardār Lane	G-9
+152	Johnson Road (Liāquat Avenue)	G-9
+153	Munīr Hussain Lane	H-9
+154	Mitford Medical College	F-9
+155	Akmal Khān Road	F-10
+156	Lion Cinema	F-10
+157	Dacca National Medical Institute	G-10
+158	Abdur Raūf Road	G-10
+159	Nārinda Road	G-10
+160	Sarat Gupta Road	H-10
+161	Islāmpur Road	F-10
+162	Ahsanullāh Road	F-10
+163	Nawadīp Basāk Lane	G-10
+164	Municipal Office	G-10
+165	Lakshmi Bāzār Road	G-10
+166	Wiseghāt Road	F-10
+167	Lyall Street	F-10
+168	Jagannāth College	G-10
+169	State Bank of India	G-10
+170	Patlākhān Lane	G-10
+171	Nawāb Ahsanullāh Road	F-10
+172	Bulbul Academy of Fine Arts	F-10
+173	Simpson Road	F-10
+175	Moulāna Sakhāwat Ali Road	G-10
+176	Shyāma Prashad Chawdhury Lane	G-10
+177	Iswar Dās Lane	G-10
+178	Subhās Bose Avenue	G-10
+179	Distillery Road	H-10
+180	Hemendra Kumār Dās Road	G-10
+181	Piyāri Dās Road	G-10
+182	Rūp Chandra Dās Road	G-10
+183	Moulāna Mohd. Ali Road	G-10
+184	Sadarghāt Rd (Chittaranjan Ave)	G-10
+186	Harish Chandra Bose Road	G-10
+187	Walter Road	G-10
+188	Sharāfatganj Lane	H-10
+189	Gobinda Dās Lane	G-10
+190	Sashi Bhushan Chatterjee Lane	H-10
+191	Rājani Chowdhury Road	H-10
+192	Anjuman Mofīd-ul-Islām School	H-11
+193	Arminian Road	F-9
+194	Basanta Kumār Dās Road	G-11
+196	Kālicharan Sāha Road	H-11
+197	Dhālkānagar Lane	
+198	Ālamganj Road	H-11
+199	Farīdābād Lane	H-11
+200	Animal Husbandary-Veterinary Hospital	F-8

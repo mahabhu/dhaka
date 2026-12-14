@@ -1,0 +1,109 @@
+Ref	Name
+1	Educational Directorate
+2	Forest Office
+3	Rationing Office
+4	Dilkusha Road
+5	Dacca Electric Supply Office
+6	Legislative Assembly Hall
+7	Postmaster General's Office
+8	Azīmpura Road
+9	Engineering College
+10	E. B. Rly. Office
+11	P. T. O & Telephone Exchange Office
+12	E. B. Rly. Hospital
+13	Dacca Museum
+14	Medical College
+15	Joynāg Road
+16	Nilambar Sāha Road
+17	Lalit Mohan Dāss Lane
+18	Shaikh Sāhib's Bāzār Lane
+19	Husaini Dālān Road
+20	Broadcasting Station
+21	Veterinary Hospital
+22	Āgha Masīh Lane
+23	Siddique Bāzār Lane
+24	Station Road
+25	Bamācharan Chakerverti Road
+26	Jogīnagar Lane
+27	Ganga Rām Shāh Lane
+28	Deputy High Commissioner for India in Pākistān Office
+29	Larmeni Street
+30	Qamrunnisa Girls' High School
+31	Hathkhola Road
+32	Folder Street
+33	Hare Street
+34	Kayet Toli Road
+35	B. K. Gānguli Road
+36	Sir Nāzimuddīn Road
+37	Umesh Dutt Road
+38	Kāzi Riāzuddīn Road
+39	Shāyista Khān Road
+40	Harnāth Ghosh Road
+41	Chāndnighāt Lane
+42	Chauk Circular Road
+43	Training College Road
+44	Kāzīmuddīn Siddīque Lane
+45	Bangshāl Road
+46	Nishāt Talkies
+47	Nawābpur Road
+48	Gopi Mohan Basāk Lane
+49	Tāhirbāgh Lane
+50	Baldar Chawdhary Garden
+51	Wyer Street
+52	Salīmullāh Intermediate College
+53	Shāh Sāhib Lane
+54	Bhajahari Sāha Street
+55	Padmānidhi Lane
+56	Lālchand Makhan Lane
+57	Goālnagar Lane
+58	Bansabāri Lane
+59	Tānti Bāzār Lane
+60	Rājendra Banarjee Street
+61	Nawāb Yūsuf Road
+62	K. P. Bose Street
+63	Arminian Road
+64	Ānanda Roy Road
+65	Baradākinkar Roy Lane
+66	Mitford Road
+67	Mitford Medical School
+68	Gopināth Datta Kavirāj Street
+69	Zinda Bāhār Lane
+70	Islāmpur Road
+71	Ashoke Lane
+72	Dacca National Medical Institute
+73	Johnson Road
+74	Nāsiruddīn Sarkār Lane
+75	Abdur Raūf Road
+76	Lāl Mohan Sāha Street
+77	Narinda Road
+78	Sarat Gupta Road
+79	Munīr Husain Lane
+80	Nawadwīp Basāk Lane
+81	Subhās Bose Avenue
+82	Shyma Prashād Chawdhury Lane
+83	Municipal Office
+84	Patlākhāl Lane
+85	Imperial Bank
+86	Lyall Street
+87	Wise Ghāt Road
+88	Nawāb Ahsānullāh Road
+89	Simpson Road
+90	Sadarghāt Road
+91	Bangla Bāzār Road
+92	Northbrook Hall Road
+93	Piyāri Dāss Road
+94	Gobinda Dāss Lane
+95	Īshwar Dāss Lane
+96	Hemendra Kumār Dāss Road
+97	Distillery Road
+98	Sharāfatganj Lane
+99	Sashi Bhushan Chatterjee Lane
+100	Rājani Chawdhury Road
+101	Anjuman Mufīd-ul-Islām High School
+102	Walter Road
+103	Keshab Banarjee Road
+104	Dhalkanagar Lane
+105	Kālicharan Sāha Road
+106	Ālamganj Road
+107	Farīdābād Lane
+108	Baldar Chawdhary Garden Road
