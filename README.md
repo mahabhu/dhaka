@@ -1,0 +1,1 @@
+I am trying to collect as many high resolution maps of Dhaka as possible, before or upto the year 2000. If you have a hard copy or soft copy that might enrich this collection even further, please contact: mashroor184@gmail.com
